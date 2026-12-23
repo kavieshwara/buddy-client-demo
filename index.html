@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src buddy:; script-src buddy:; img-src buddy: data: blob:; style-src buddy: 'unsafe-inline'; media-src blob:; connect-src 'none'; form-action 'none'"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Buddy • Learn & Play</title><link rel="stylesheet" href="style.css"><link rel="icon" href="assets/logo.svg"></head>
+<body data-view="welcome"><header hidden><div class="row"><button id="home"><img src="assets/logo.svg" alt="">Buddy</button><nav><button class="active" id="talk"><i data-lucide="messages-square"></i>Talk</button><button id="games"><i data-lucide="gamepad-2"></i>Games</button><button id="rewards"><i data-lucide="trophy"></i>Rewards</button></nav><div class="end"><button id="user" title="Switch explorer" aria-label="Switch explorer"></button><button id="score" aria-label="My stars"><span class="star">★</span><b>0</b></button><button id="settings" aria-label="Settings"><i data-lucide="settings"></i></button></div></div></header>
+<section id="welcome">
+ <div class="welcomeBar"><div class="brand"><img src="assets/logo.svg" alt="">Buddy</div><button id="manage"><i data-lucide="pencil"></i> Parents</button></div>
+ <div class="welcomeCenter"><div class="greeting"><b>✦</b> Who’s playing today? <b>✦</b></div>
+<p id="instruction">Choose your explorer to begin</p>
+<p class="browser-preview">Browser preview with sample replies, games, and read aloud. Use a nickname to try it out.</p>
+ <div id="players"></div>
+ <button id="add"><i data-lucide="plus-circle"></i> Add explorer</button></div>
+ <div class="local"><i data-lucide="shield-check"></i> Saved on this device</div>
+</section>
+<section id="loading" hidden role="status"><div class="runner"><span class="tinyBody"></span><span class="littleHead"><b></b><em></em></span><span class="littleHand"></span></div><h2></h2><div class="trail"><b></b></div></section>
+<section id="hub" class="view" hidden></section>
+<section id="progress" class="view" hidden></section>
+<section id="match" class="view" hidden></section>
+<section id="spell" class="view" hidden></section>
+<main hidden><div id="quizHead" hidden><button class="back">‹ Games</button><b></b><div id="steps"></div></div><div id="practiceBar"><b id="topicLabel">Free talk</b><span id="remaining"></span><button id="endPractice" hidden>Finish practice</button><button id="familyBtn"><i data-lucide="lock-keyhole"></i> Parents</button></div><section id="sky"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div><div class="cloud c4"></div>
+<img class="balloon" src="assets/balloon.svg" alt=""><div class="scene">
+<div class="buddy"><span class="tw t1">✦</span><span class="tw t2">✦</span><span class="tw t3">✦</span><span class="tw t4">✦</span>
+<canvas aria-label="Buddy, a waving robot"></canvas><div id="portrait" hidden><img alt="Family photo tutor"><canvas id="portraitMotion" aria-hidden="true"></canvas></div>
+<div class="shadow"></div></div>
+<div class="right"><div class="bubble"><button id="replay" aria-label="Read aloud"><i data-lucide="volume-2"></i></button><div id="words" aria-live="polite"></div><div id="choices"></div></div>
+<div id="controls"><button id="mic"><i data-lucide="mic"></i><span>Start chat</span></button><button id="type" aria-label="Type a message"><i data-lucide="keyboard"></i></button></div>
+<form hidden><input maxlength="350" autocomplete="off" placeholder="Ask me anything…" aria-label="Your message"><button aria-label="Send"><i data-lucide="send-horizontal"></i></button><button type="button" id="closeType" aria-label="Close typing"><i data-lucide="x"></i></button></form>
+<div id="note"></div></div></div>
+</section>
+<section class="topics row"><div class="title"><h2>Practise English</h2><button id="switch"><i data-lucide="repeat-2"></i><span>Switch buddy</span></button></div><div id="cards"></div><footer><span></span> Offline on this device</footer></section></main>
+<dialog><button id="close" aria-label="Close"><i data-lucide="x"></i></button><article></article></dialog><script src="assets/icons.js"></script><script src="app.js"></script><script src="assets/family.js"></script><script src="assets/pages.js"></script><script src="robot.js"></script><script src="assets/portrait.js"></script></body></html>

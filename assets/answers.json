@@ -1,0 +1,101 @@
+{
+  "hello": [
+    "Hi! What are you curious about today?"
+  ],
+  "how": [
+    "I'm ready to learn with you!",
+    "How are you feeling today?"
+  ],
+  "name": [
+    "I'm Buddy, your AI learning friend!"
+  ],
+  "sachin": [
+    "Sachin Tendulkar is an Indian cricket legend.",
+    "Fans call him the Little Master."
+  ],
+  "centuries": [
+    "He scored a hundred international centuries!",
+    "That's 51 in Tests and 49 in one-day internationals."
+  ],
+  "century": [
+    "A century means a hundred runs by one batter in an innings."
+  ],
+  "test": [
+    "Sachin scored 51 Test centuries."
+  ],
+  "odi": [
+    "He scored 49 centuries in one-day internationals."
+  ],
+  "cup": [
+    "Sachin won the Cricket World Cup with India in 2011."
+  ],
+  "mars": [
+    "Mars is the red planet.",
+    "Rust in its dust gives it that colour."
+  ],
+  "planets": [
+    "Eight planets orbit our Sun.",
+    "Can you name the planet we live on?"
+  ],
+  "planet": [
+    "A planet is a large, round world that travels around a star.",
+    "Earth is one!"
+  ],
+  "jupiter": [
+    "Jupiter is the biggest planet in our solar system."
+  ],
+  "mammal": [
+    "A mammal is an animal that feeds its babies milk.",
+    "Even whales are mammals!"
+  ],
+  "animal": [
+    "The blue whale is the largest animal on Earth."
+  ],
+  "thanks": [
+    "You're welcome! What shall we explore next?"
+  ],
+  "lightning": [
+    "Lightning is a giant electric spark.",
+    "It happens when electric charges build up and suddenly move through the air."
+  ],
+  "ocean": [
+    "The Pacific Ocean is the largest.",
+    "It stretches from Asia and Australia to the Americas."
+  ],
+  "gravity": [
+    "Gravity pulls things together.",
+    "When you drop a ball, Earth’s gravity pulls it toward the ground."
+  ],
+  "flight": [
+    "Their wings push air down.",
+    "The air pushes back up, helping the bird stay in the sky."
+  ],
+  "rain": [
+    "Tiny drops of water join up in clouds.",
+    "When the drops get big enough, they fall as rain."
+  ],
+  "moon": [
+    "The Moon reflects sunlight.",
+    "It’s a little like a mirror in the sky."
+  ],
+  "bees": [
+    "Bees make honey for food.",
+    "They store it for times when there aren’t many flowers."
+  ],
+  "earth": [
+    "Earth spins like a top.",
+    "When your part turns away from the Sun, it becomes night."
+  ],
+  "run": [
+    "The batters can run to swap ends.",
+    "Each completed swap usually adds one run to the score."
+  ],
+  "six": [
+    "A six earns six runs.",
+    "The batter hits the ball over the boundary without a bounce."
+  ],
+  "zero": [
+    "Zero means none.",
+    "Imagine an empty basket. How many apples are in it?"
+  ]
+}
